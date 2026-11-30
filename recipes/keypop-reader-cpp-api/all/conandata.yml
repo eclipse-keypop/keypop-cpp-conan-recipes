@@ -1,4 +1,4 @@
 sources:
-  "2.1.1":
-    url: "https://github.com/eclipse-keypop/keypop-reader-cpp-api/archive/refs/tags/2.1.1.tar.gz"
-    sha256: "4593f185ff7654fa416c09bd0d55030f996763347b8ced91e35b5f144af4efda"
+  "2.1.2":
+    url: "https://github.com/eclipse-keypop/keypop-reader-cpp-api/archive/refs/tags/2.1.2.tar.gz"
+    sha256: "5d7df664ba44188d7f5f7001d3aa6b5b72f8021cc1170ab38573effc42906c5b"
